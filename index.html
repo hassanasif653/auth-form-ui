@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login and Signup</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Signup Card -->
+    <section class="card" id="signupCard">
+      <h1>Create Account</h1>
+      <form id="signupForm" onsubmit="userSignUp(event)">
+        <div class="textboxes">
+          <input id="firstname" type="text" placeholder="First Name" required />
+          <input id="lastname" type="text" placeholder="Last Name" required />
+          <input id="email" type="email" placeholder="Email Address" required />
+          <input id="password" type="password" placeholder="Password" required />
+
+          <div class="checkbox-group">
+            <input type="checkbox" id="terms" required />
+            <label for="terms">I Agree to the
+              <a href="#" class="link">Terms & Conditions</a>
+            </label>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary">Sign Up</button>
+        <p id="signupMessage"></p>
+        <p class="switch-text">
+          Already have an account? 
+          <a href="#" class="link" onclick="showLogin()">Log In</a>
+        </p>
+      </form>
+    </section>
+
+    <!-- Login Card -->
+    <section class="card" id="loginCard" style="display: none;">
+      <h1>Welcome Back</h1>
+      <form id="loginForm" onsubmit="userLogin(event)">
+        <div class="textboxes">
+          <input id="loginEmail" type="email" placeholder="Email Address" required />
+          <input id="loginPassword" type="password" placeholder="Password" required />
+          
+          <div class="checkbox-group remember-me">
+            <input type="checkbox" id="remember" />
+            <label for="remember">Remember me</label>
+          </div>
+
+          <p class="forgot-password">
+            <a href="#" class="link">Forgot Password?</a>
+          </p>
+        </div>
+        <button type="submit" class="btn-primary">Log In</button>
+        <p id="loginMessage"></p>
+        <p class="switch-text">
+          Don’t have an account? 
+          <a href="#" class="link" onclick="showSignup()">Sign Up</a>
+        </p>
+      </form>
+    </section>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+ 
